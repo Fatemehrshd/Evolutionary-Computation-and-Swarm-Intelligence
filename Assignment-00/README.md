@@ -37,10 +37,7 @@ The experiments demonstrate that increasing chromosome length exponentially expa
 | File | Description |
 |---|---|
 | `report.pdf` | Complete assignment report |
-| `report.tex` | LaTeX source code |
 | `code.ipynb` | Python implementation and experimental results |
-| `results.png` | Visualization of initial and final populations |
-| `fum.png` | University logo |
 
 ## Technologies
 
