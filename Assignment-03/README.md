@@ -26,7 +26,7 @@ It also examines the effects of algorithm parameters and separates the contribut
 
 ## Files
 
-- `README.md`: Assignment description.
+- `code.ipynb`: Implementation.
 - `report.pdf`: Report.
 
 ## Main Findings
