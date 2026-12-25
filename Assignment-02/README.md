@@ -1,4 +1,4 @@
-# Assignment 03: Schema Fundamentals and Applications of the Schema Theorem
+# Assignment 02: Schema Fundamentals and Applications of the Schema Theorem
 
 ## Overview
 
